@@ -31,13 +31,13 @@
     <text x="22" y="30" class="card-title">⚡ Coding Momentum</text>
 
     <g transform="translate(22, 68)">
-      <text x="0" y="0" class="metric-accent">957</text>
+      <text x="0" y="0" class="metric-accent">961</text>
       <text x="0" y="18" class="metric-label">Contributions (1 yr)</text>
     </g>
 
     <g transform="translate(195, 68)">
       <text x="0" y="0" class="metric-val">13 <tspan font-size="14" font-weight="600" fill="#64748b">days</tspan></text>
-      <text x="0" y="18" class="metric-label">Longest Streak (Curr: 9d)</text>
+      <text x="0" y="18" class="metric-label">Longest Streak (Curr: 11d)</text>
     </g>
 
     <line x1="22" y1="108" x2="344" y2="108" stroke="#1e293b" stroke-width="1" />
