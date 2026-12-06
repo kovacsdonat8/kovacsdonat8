@@ -31,13 +31,13 @@
     <text x="22" y="30" class="card-title">⚡ Coding Momentum</text>
 
     <g transform="translate(22, 68)">
-      <text x="0" y="0" class="metric-accent">961</text>
+      <text x="0" y="0" class="metric-accent">965</text>
       <text x="0" y="18" class="metric-label">Contributions (1 yr)</text>
     </g>
 
     <g transform="translate(195, 68)">
       <text x="0" y="0" class="metric-val">13 <tspan font-size="14" font-weight="600" fill="#64748b">days</tspan></text>
-      <text x="0" y="18" class="metric-label">Longest Streak (Curr: 0d)</text>
+      <text x="0" y="18" class="metric-label">Longest Streak (Curr: 1d)</text>
     </g>
 
     <line x1="22" y1="108" x2="344" y2="108" stroke="#1e293b" stroke-width="1" />
@@ -63,7 +63,7 @@
     
       <g transform="translate(48, 0)">
         <rect x="0" y="0" width="14" height="38" rx="4" fill="#0f172a" />
-        <rect x="0" y="20" width="14" height="18" rx="4" fill="#334155" />
+        <rect x="0" y="22" width="14" height="16" rx="4" fill="#334155" />
         <text x="7" y="52" text-anchor="middle" class="day-label">W</text>
       </g>
     
@@ -87,7 +87,7 @@
     
       <g transform="translate(144, 0)">
         <rect x="0" y="0" width="14" height="38" rx="4" fill="#0f172a" />
-        <rect x="0" y="1" width="14" height="37" rx="4" fill="#334155" />
+        <rect x="0" y="2" width="14" height="36" rx="4" fill="#334155" />
         <text x="7" y="52" text-anchor="middle" class="day-label">S</text>
       </g>
     
@@ -103,8 +103,8 @@
       <rect width="340" height="12" fill="#0f172a" />
       <rect x="0.0" y="0" width="143.5" height="12" fill="#A97BFF" />
       <rect x="143.5" y="0" width="80.4" height="12" fill="#3178c6" />
-      <rect x="223.9" y="0" width="42.6" height="12" fill="#ff5a03" />
-      <rect x="266.4" y="0" width="29.1" height="12" fill="#b07219" />
+      <rect x="223.8" y="0" width="42.6" height="12" fill="#ff5a03" />
+      <rect x="266.5" y="0" width="29.1" height="12" fill="#b07219" />
       <rect x="295.6" y="0" width="28.1" height="12" fill="#f1e05a" />
       <rect x="323.7" y="0" width="16.3" height="12" fill="#f34b7d" />
     </g>
