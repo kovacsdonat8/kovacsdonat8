@@ -31,7 +31,7 @@
     <text x="22" y="30" class="card-title">⚡ Coding Momentum</text>
 
     <g transform="translate(22, 68)">
-      <text x="0" y="0" class="metric-accent">1,126</text>
+      <text x="0" y="0" class="metric-accent">1,132</text>
       <text x="0" y="18" class="metric-label">Contributions (1 yr)</text>
     </g>
 
@@ -75,7 +75,7 @@
     
       <g transform="translate(96, 0)">
         <rect x="0" y="0" width="14" height="38" rx="4" fill="#0f172a" />
-        <rect x="0" y="16" width="14" height="22" rx="4" fill="#334155" />
+        <rect x="0" y="15" width="14" height="23" rx="4" fill="#334155" />
         <text x="7" y="52" text-anchor="middle" class="day-label">F</text>
       </g>
     
